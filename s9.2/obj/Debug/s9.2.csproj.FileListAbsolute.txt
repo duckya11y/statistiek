@@ -1,0 +1,10 @@
+C:\Users\dtafs\source\repos\s9.2\s9.2\bin\Debug\s9.2.exe.config
+C:\Users\dtafs\source\repos\s9.2\s9.2\bin\Debug\s9.2.exe
+C:\Users\dtafs\source\repos\s9.2\s9.2\bin\Debug\s9.2.pdb
+C:\Users\dtafs\source\repos\s9.2\s9.2\obj\Debug\s9.2.csproj.AssemblyReference.cache
+C:\Users\dtafs\source\repos\s9.2\s9.2\obj\Debug\s9._2.Form1.resources
+C:\Users\dtafs\source\repos\s9.2\s9.2\obj\Debug\s9._2.Properties.Resources.resources
+C:\Users\dtafs\source\repos\s9.2\s9.2\obj\Debug\s9.2.csproj.GenerateResource.cache
+C:\Users\dtafs\source\repos\s9.2\s9.2\obj\Debug\s9.2.csproj.CoreCompileInputs.cache
+C:\Users\dtafs\source\repos\s9.2\s9.2\obj\Debug\s9.2.exe
+C:\Users\dtafs\source\repos\s9.2\s9.2\obj\Debug\s9.2.pdb
